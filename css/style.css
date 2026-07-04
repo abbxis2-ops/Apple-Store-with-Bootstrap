@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    background-color: white;
+}
+.navbar-cont{
+    font-size: 14px;
+}
+.learn-btn{
+     border-radius: 50px;
+     background-color: #0071e3;
+     color: white;
+}
+.shop-btn{
+     border-radius: 50px;
+     color: #0071e3;
+     border: #0071e3;
+}
+.shop p{
+    font-size: 25px;
+    font-family: 700;
+}
+.main{
+    background-color: #f5f5f7;
+}
+.foot-text{
+    margin: auto;
+    font-size: 12px;
+    color: #707070;
+}
+.foot{
+    max-width: 1000px;
+
+}
+.ban{
+        background-color: #f5f5f7;
+}
+.feet ul li{
+    list-style-type: none;
+}
+.feet ul li h4{
+    font-size: 15px;
+}
+.card-5{
+    width: 49%;
+}
+.card-1 h1{
+    color: white; 
+}
+.card-1 p{
+    color: white;
+}
+.card-2{
+    background-color: black;
+}
+.card-2 .learn-btn{
+   width: 130px;
+}
+.card-2 .shop-btn{
+    width: 130px;
+}
+.card-3{
+    background-color: #f5f5f7;
+     width: 49%;
+
+
+}
+.upper{
+    color: white;
+}
